@@ -1,0 +1,47 @@
+[
+  {
+    "id": "famas-da-xoa",
+    "loai": "Vòng Quay Bay Màu",
+    "ten": "Famas Dạ Xoa",
+    "moi": true,
+    "batDau": "2026-12-13T00:00:00+07:00",
+    "ketThuc": "2027-01-05T23:59:00+07:00",
+    "banner": "1000003493.jpg"
+  },
+  {
+    "id": "tich-luy-kim-cuong",
+    "loai": "Tích Lũy Kim Cương",
+    "ten": "Balo Người Tuyết",
+    "moi": true,
+    "batDau": "2026-12-16T00:00:00+07:00",
+    "ketThuc": "2026-12-31T23:59:00+07:00",
+    "banner": "1000003489.jpg"
+  },
+  {
+    "id": "banh-xe-nhan-pham",
+    "loai": "Bánh Xe Nhân Phẩm",
+    "ten": "Cậu Bé Tuyết - Tiểu Thư Bông Tuyết",
+    "moi": true,
+    "batDau": "2026-12-18T00:00:00+07:00",
+    "ketThuc": "2026-12-27T23:59:00+07:00",
+    "banner": "1000003487.png"
+  },
+  {
+    "id": "hanh-dong-ket-thuc-hung-dong",
+    "loai": "Vòng Quay Bay Màu",
+    "ten": "Hành Động Kết Thúc - Hừng Đông",
+    "moi": true,
+    "batDau": "2026-12-16T00:00:00+07:00",
+    "ketThuc": "2026-12-25T23:59:00+07:00",
+    "banner": "1000003486.png"
+  },
+  {
+    "id": "hanh-dong-bay-hung-dong",
+    "loai": "Vòng Quay Bay Màu",
+    "ten": "Hành Động Bay - Hừng Đông",
+    "moi": true,
+    "batDau": "2026-12-20T00:00:00+07:00",
+    "ketThuc": "2026-12-29T23:59:00+07:00",
+    "banner": "1000003485.png"
+  }
+]
