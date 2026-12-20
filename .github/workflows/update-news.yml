@@ -1,0 +1,33 @@
+name: Cap nhat tin tuc Free Fire
+
+on:
+  schedule:
+    # Tu dong chay luc 06:00 sang gio Viet Nam (23:00 UTC) moi ngay
+    - cron: "0 23 * * *"
+  workflow_dispatch: # Cho phep bam nut chay thu bang tay
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tai code ve may ao
+        uses: actions/checkout@v4
+
+      - name: Tai file JSON moi nhat tu RSS.app
+        run: |
+          curl -fsSL "https://rss.app/feeds/v1.1/te9pEzrXDDywI1Lv.json" -o news.json
+
+      - name: Luu va day file news.json len repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --staged --quiet; then
+            echo "Khong co tin moi."
+          else
+            git commit -m "Auto update news.json"
+            git push
+          fi
